@@ -1,0 +1,87 @@
+{
+    "name": "Нельзя создать курьера с занятым логином",
+    "status": "passed",
+    "steps": [
+        {
+            "name": "Получение логина и пароля существующего курьера",
+            "status": "passed",
+            "start": 1755859791206,
+            "stop": 1755859791206
+        },
+        {
+            "name": "Повторная отправка запроса на создание курьера с тем же логином",
+            "status": "passed",
+            "steps": [
+                {
+                    "name": "Создание курьера",
+                    "status": "passed",
+                    "parameters": [
+                        {
+                            "name": "body",
+                            "value": "{'login': 'kenneth84', 'password': '(t32IL9HD^'}"
+                        }
+                    ],
+                    "start": 1755859791207,
+                    "stop": 1755859791278
+                }
+            ],
+            "start": 1755859791206,
+            "stop": 1755859791278
+        },
+        {
+            "name": "Проверяем, что статус-код 409 и возвращает сообщение об ошибке",
+            "status": "passed",
+            "start": 1755859791278,
+            "stop": 1755859791278
+        }
+    ],
+    "start": 1755859791206,
+    "stop": 1755859791279,
+    "uuid": "2624db01-ad8e-4616-bdf1-68b67c7b76e7",
+    "historyId": "7507967dceee15008d11e4e2fee04db8",
+    "testCaseId": "7507967dceee15008d11e4e2fee04db8",
+    "fullName": "tests.test_create_courier.TestCreateCourier#test_create_courier_with_existing_login_conflict",
+    "labels": [
+        {
+            "name": "feature",
+            "value": "Создание курьера"
+        },
+        {
+            "name": "parentSuite",
+            "value": "tests"
+        },
+        {
+            "name": "suite",
+            "value": "test_create_courier"
+        },
+        {
+            "name": "subSuite",
+            "value": "TestCreateCourier"
+        },
+        {
+            "name": "host",
+            "value": "DESKTOP-RBMMNHH"
+        },
+        {
+            "name": "thread",
+            "value": "1765-MainThread"
+        },
+        {
+            "name": "framework",
+            "value": "pytest"
+        },
+        {
+            "name": "language",
+            "value": "cpython3"
+        },
+        {
+            "name": "package",
+            "value": "tests.test_create_courier"
+        }
+    ],
+    "titlePath": [
+        "tests",
+        "test_create_courier.py",
+        "TestCreateCourier"
+    ]
+}
